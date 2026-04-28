@@ -1,0 +1,46 @@
+Product_ID,Brand,Model,Category,Processor,RAM,Storage,Use Case,Price_Min_INR,Price_Max_INR
+LAP001,HP,255 G10,Budget,Ryzen 3 / 5,8GB,512GB SSD,Business / Basic,35000,45000
+LAP002,HP,15s,Budget,Intel i3 / Ryzen 3,8GB,256-512GB SSD,Students / Daily Use,38000,50000
+LAP003,HP,15 Ryzen 5,Budget,Ryzen 5,8-16GB,512GB SSD,Students / Office,45000,55000
+LAP004,HP,14 (13th Gen),Mid-range,Intel i5 13th Gen,16GB,512GB SSD,Office / Productivity,60000,75000
+LAP005,HP,15 (13th Gen),Mid-range,Intel i5 13th Gen,16GB,512GB SSD,Office / Multitasking,65000,80000
+LAP006,HP,OmniBook 7,Mid-range,Intel i7,16GB,512GB SSD,Premium Office,80000,95000
+LAP007,HP,OmniBook X Flip,Premium,Intel i7,16GB,1TB SSD,Creators / 2-in-1,110000,140000
+LAP008,HP,Omen 16,Gaming,Intel i7 / Ryzen 7,16GB,1TB SSD,Gaming / Heavy Work,120000,180000
+LAP009,HP,Omen (High-end),Gaming,Intel i9 / Ryzen 9,32GB,1TB SSD,High-end Gaming,180000,250000
+LAP010,HP,Omen MAX,High-end,Intel i9 + RTX,32GB,1-2TB SSD,Extreme Gaming,220000,270000
+
+LAP011,Dell,Vostro 3520,Budget,Intel i3 13th Gen,8-16GB,512GB SSD,Business / Basic,40000,45000
+LAP012,Dell,Inspiron 3520,Budget,Intel i5 12th Gen,8GB,512GB SSD,Students / Daily Use,42000,48000
+LAP013,Dell,Inspiron 15 3535,Budget,AMD Ryzen 5,8-16GB,512GB SSD,Students / Office,45000,55000
+LAP014,Dell,Inspiron 14 5440,Mid-range,Intel Core 3 / i5,8-16GB,512GB SSD,Office / Productivity,39000,70000
+LAP015,Dell,Inspiron 16 Plus,Mid-range,Intel Core Ultra 5,16GB,512GB SSD,Multitasking / Premium Office,75000,85000
+LAP016,Dell,14 Plus 2-in-1,Mid-range,Intel Core Ultra 5,16GB,512GB SSD,2-in-1 / Creators,85000,95000
+LAP017,Dell,16 Plus (AI),Premium,Intel Core Ultra 5,16GB,512GB SSD,AI / Premium Work,100000,110000
+LAP018,Dell,XPS 14,Premium,Intel Core Ultra,16GB,512GB SSD,High-end / Creators,180000,200000
+LAP019,Dell,XPS 16,Premium,Intel Core Ultra,16-32GB,1TB SSD,High-end Performance,200000,250000
+LAP020,Dell,G15 Gaming,Gaming,Intel i5 13th Gen + RTX 3050,16GB,1TB SSD,Gaming / Heavy Work,75000,90000
+LAP021,Dell,Alienware Aurora,Gaming,Intel Core Ultra + RTX,16-32GB,1TB SSD,High-end Gaming,130000,180000
+LAP022,Dell,Alienware Area-51,High-end,Intel Core Ultra HX + RTX 50,32GB,1-2TB SSD,Extreme Gaming,300000,320000
+
+LAP023,Acer,Aspire 3,Budget,Intel Celeron / i3,8GB,256-512GB SSD,Students / Basic,23000,40000
+LAP024,Acer,Aspire Lite,Budget,Intel i5 / Ryzen 5,8-16GB,512GB SSD,Students / Office,45000,60000
+LAP025,Acer,Acer One,Budget,Intel i3,8GB,512GB SSD,Daily Use,25000,35000
+LAP026,Acer,Aspire 5,Mid-range,Intel i5 / Ryzen 5,8-16GB,512GB SSD,Office / Productivity,50000,65000
+LAP027,Acer,Swift Go / Swift Lite,Mid-range,Intel Core Ultra / i5,16GB,512GB SSD,Thin & Light / Premium Office,60000,90000
+LAP028,Acer,TravelMate,Business,Intel i5 / i7,16GB,512GB SSD,Business / Professionals,70000,100000
+LAP029,Acer,Nitro 5,Gaming,Intel i5 / Ryzen 5 + RTX 3050,16GB,512GB-1TB SSD,Gaming / Heavy Work,60000,90000
+LAP030,Acer,Nitro V,Gaming,Intel i5 13th Gen + RTX,16GB,512GB SSD,Gaming / Performance,80000,100000
+LAP031,Acer,Predator Helios Neo,Gaming,Intel i7 + RTX 4060/5070,16-32GB,1TB SSD,High-end Gaming,110000,160000
+LAP032,Acer,Predator Helios / Triton,High-end,Intel i9 + RTX,32GB,1-2TB SSD,Extreme Gaming / Creators,160000,400000
+
+LAP033,Apple,MacBook Air M1,Budget,Apple M1,8GB,256GB SSD,Students / Basic,63000,80000
+LAP034,Apple,MacBook Air M2,Budget,Apple M2,8-16GB,256-512GB SSD,Students / Office,70000,100000
+LAP035,Apple,MacBook Air M3 (13-inch),Mid-range,Apple M3,8-16GB,256-512GB SSD,Office / Productivity,95000,145000
+LAP036,Apple,MacBook Air M3 (15-inch),Mid-range,Apple M3,8-16GB,512GB SSD,Large Display / Productivity,110000,150000
+LAP037,Apple,MacBook Air M4 / M5,Mid-range,Apple M4 / M5,16GB,512GB SSD,Premium Office / AI,120000,140000
+LAP038,Apple,MacBook Pro M2 (13-inch),Premium,Apple M2,8-16GB,256-512GB SSD,Developers / Creators,85000,130000
+LAP039,Apple,MacBook Pro M3 (14-inch),Premium,Apple M3,16GB,512GB SSD,High-end Work,140000,200000
+LAP040,Apple,MacBook Pro M3 (16-inch),Premium,Apple M3 Pro / Max,16-32GB,512GB-1TB SSD,Heavy Workloads,200000,260000
+LAP041,Apple,MacBook Pro M4/M5 Pro,High-end,Apple M4/M5 Pro,16-36GB,1TB SSD,Professional / AI Work,190000,300000
+LAP042,Apple,MacBook Pro M4/M5 Max,High-end,Apple M4/M5 Max,32-64GB,1-2TB SSD,Extreme Performance,250000,400000

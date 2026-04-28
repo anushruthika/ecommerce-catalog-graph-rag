@@ -1,0 +1,11 @@
+Accessory_ID,Product_Name,Brand,Category,Base_Price_INR,Discount_Percent,Final_Price_INR,Compatible_Category,Linked_Laptop_IDs,Offer_Type
+ACC001,HP Wireless Mouse 200,HP,Mouse,999,10,899,All,LAP001|LAP002|LAP003|LAP004|LAP005,Bundle
+ACC002,Logitech M331 Silent,Logitech,Mouse,1499,15,1274,All,LAP011|LAP012|LAP013|LAP014,Top Seller
+ACC003,HP Wired Keyboard K150,HP,Keyboard,799,5,759,All,LAP001|LAP002|LAP011|LAP012,Combo
+ACC004,Logitech K380 Wireless,Logitech,Keyboard,2999,20,2399,Premium,LAP006|LAP007|LAP017|LAP018|LAP033|LAP034,Premium Combo
+ACC005,HP H150 Headset,HP,Headset,1299,10,1169,All,LAP001|LAP002|LAP003|LAP011|LAP012,Work Combo
+ACC006,HP Laptop Backpack,HP,Backpack,1999,25,1499,All,LAP001|LAP002|LAP003|LAP004|LAP011|LAP012|LAP013,Bundle
+ACC007,Cosmic Byte Cooling Pad,Cosmic Byte,Cooling Pad,1999,15,1699,Gaming,LAP008|LAP009|LAP010|LAP020|LAP021|LAP029|LAP030, Gaming Combo
+ACC008,Dell USB-C Dock,Dell,Docking Station,8999,10,8099,Premium,LAP015|LAP016|LAP017|LAP018|LAP019|LAP039,Office Setup
+ACC009,Apple Magic Mouse,Apple,Mouse,7500,5,7125,Apple,LAP033|LAP034|LAP035|LAP036|LAP037,Apple Bundle
+ACC010,Apple Magic Keyboard,Apple,Keyboard,9900,8,9108,Apple,LAP033|LAP034|LAP035|LAP036|LAP037,Apple Bundle

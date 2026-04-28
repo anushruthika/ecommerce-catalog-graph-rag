@@ -1,0 +1,9 @@
+langchain-experimental
+langchain-community
+langchain
+networkx
+langchain-google-genai
+langchain-core
+json-repair
+google-generativeai
+google-cloud-storage
